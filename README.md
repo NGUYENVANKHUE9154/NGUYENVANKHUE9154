@@ -21,6 +21,6 @@ WanderNao connects travelers with local guides, interpreters and tour companies 
 
 ---
 
-### 안녕하세요, 응웬반꿰입니다
+### 안녕하세요, 김재한입니다
 
 **WanderNao 창업자 겸 대표**입니다. 여행자와 한국 현지 가이드, 통역사, 여행사를 연결하고, 한국에 사는 베트남인의 일자리, 봉사활동, 생활 서비스 찾기를 돕고 있습니다.
